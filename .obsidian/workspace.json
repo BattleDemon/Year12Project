@@ -11,12 +11,15 @@
             "id": "e1f5af085ca894d1",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Documentation/accvsauth.png"
+                "file": "temp important invoice info.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "lucide-image",
-              "title": "accvsauth"
+              "icon": "lucide-file",
+              "title": "temp important invoice info"
             }
           }
         ]
@@ -195,8 +198,17 @@
       "obsidian-import-json:JSON/CSV Importer": false
     }
   },
-  "active": "ae93bd9d46aa6573",
+  "active": "e1f5af085ca894d1",
   "lastOpenFiles": [
+    "Documentation/vCxT1eP.jpeg",
+    "Script_with_slide_cues.md",
+    "Script Idea plan.md",
+    "Script.md",
+    "README.md",
+    "grand_strategy_game_concept.md",
+    "architecture.md",
+    "project.md",
+    "Documentation/accvsauth.png",
     "year-12-project-(4.6)/utilities/Map Extract/MapChart_Map (1).svg.import-Q8M00d",
     "year-12-project-(4.6)/utility/modified_design.png.import-4xEhRa",
     "Documentation/ifwefewmages.jpg",
@@ -207,16 +219,9 @@
     "Documentation/YxPgKj4LC27dHYVjLjXvgR-970-80.png.png",
     "Documentation/YxPgKj4LC27dHYVjLjXvgR-970-80.png.webp",
     "Documentation/\"Grand Strategy; Designing a historical simulator game\".md",
-    "Script.md",
     "Documentation/71808842227d9234d6b7b2b6c9cc150a82c4c687.jpeg",
     "Documentation/Kriegsspiel_1824.jpg",
-    "Documentation/quote-a-game-is-a-series-of-interesting-choices-sid-meier-78-35-66.jpg",
     "temp important invoice info.md",
-    "Script Idea plan.md",
-    "README.md",
-    "project.md",
-    "grand_strategy_game_concept.md",
-    "architecture.md",
     "Documentation/Year 12 Project Proposal and Speech Analysis.md",
     "Documentation/Viva Voce.md",
     "Documentation/Game Design Document.md",
@@ -231,7 +236,6 @@
     "year-12-project-(4.6)/utilities/Map Extract/MapChart_Map (1).svg.import",
     "year-12-project-(4.6)/utilities/Map Extract/MapChart_Map (2).svg.import",
     "year-12-project-(4.6)/utilities/Map Extract/culture_map.png.import",
-    "year-12-project-(4.6)/utilities/Map Extract/goodMap.png.import",
     "Documentation/Feature Ideas/Realms and Features of the Realms.md",
     "Documentation/Feature Ideas/Progression, Research and Technology.md",
     "Documentation/Feature Ideas/Modifiers.md",
@@ -242,7 +246,6 @@
     "Documentation/Feature Ideas/Regions and Regional Features.md",
     "Documentation/Feature Ideas/Resources.md",
     "Documentation/Feature Ideas/Terrain.md",
-    "Documentation/Project Timeline for report.md",
     "Untitled.canvas"
   ]
 }
